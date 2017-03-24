@@ -30,4 +30,4 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 
 * [Documentation de l'API T411](https://api.t411.li/)
 * [Documentation de l'API TVShowTime](https://api.tvshowtime.com/doc)
-* 
+* [The Open Movie Database (OMDb)](http://www.omdbapi.com/)
