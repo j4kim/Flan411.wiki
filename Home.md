@@ -25,6 +25,7 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 
 * [Modification des headers de la requête HTTP pour y insérer un token d'authentificaiton](http://stackoverflow.com/questions/14627399/setting-authorization-header-of-httpclient)
 * [Gérer les réponse HTTP contenant des fichiers](https://blogs.msdn.microsoft.com/henrikn/2012/02/17/httpclient-downloading-to-a-local-file/)
+* [Tutoriel Model-View-ViewModel pattern](https://www.tutorialspoint.com/mvvm/index.htm)
 
 ## API
 
