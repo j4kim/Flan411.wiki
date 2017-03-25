@@ -1,4 +1,4 @@
-Welcome to the Flan411 wiki!
+Bienvenue sur le wiki de Flan411!
 
 Le but du projet est de réaliser un navigateur de torrent permettant de télécharger des séries ou des films avec le *client torrent par défaut* de l'utilisateur. Ce navigateur permettrait à l'utilisateur de profiter de sites de torrents sans publicité.
 
