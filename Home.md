@@ -23,8 +23,13 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 
 # Liens utiles
 
+## HTTP
+
 * [Modification des headers de la requête HTTP pour y insérer un token d'authentificaiton](http://stackoverflow.com/questions/14627399/setting-authorization-header-of-httpclient)
 * [Gérer les réponse HTTP contenant des fichiers](https://blogs.msdn.microsoft.com/henrikn/2012/02/17/httpclient-downloading-to-a-local-file/)
+
+## MVVM (Model View ViewModel)
+
 * [Tutoriel Model-View-ViewModel pattern](https://www.tutorialspoint.com/mvvm/index.htm)
 * [Recommandations pour le pattern MVVM](https://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications/)
 * [Explication supplémentaire sur le databinding en MVVM](http://www.supinfo.com/articles/single/472-wpf-mvvm-data-binding)
@@ -34,7 +39,16 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 * [Beginner MVVM Navigation Part 1](http://www.markodevcic.com/post/Beginner_MVVM_Navigation_Part_1/)
 * [How to switch views in MVVM app](https://social.msdn.microsoft.com/Forums/vstudio/en-US/95b7b61b-909d-4eb1-b2ed-5af9d8d38041/how-to-switch-views-in-mvvm-app?forum=wpf)
 
-## API
+## Gestion des images
+
+Utile pour l'affichage des posters des films/séries depuis OMDb.
+
+* [Showing image in WPF using the URL link](http://stackoverflow.com/a/18435921)
+* [Image loading from web in wpf/surface](http://stackoverflow.com/a/4375543)
+
+## APIs
+
+APIs qui pourraient être utilisées.
 
 * [Documentation de l'API T411](https://api.t411.li/)
 * [Documentation de l'API TVShowTime](https://api.tvshowtime.com/doc)
