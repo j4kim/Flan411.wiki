@@ -31,6 +31,8 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 * [Navigation d'une vue à une autre](https://rachel53461.wordpress.com/2011/12/18/navigation-with-mvvm-2/)
 * [Navigation en MVVM](https://social.technet.microsoft.com/wiki/contents/articles/30898.simple-navigation-technique-in-wpf-using-mvvm.aspx)
 * [Switching between WPF XAML views using MVVM DataTriggers](http://www.technical-recipes.com/2016/switching-between-wpf-xaml-views-using-mvvm-datatriggers/)
+* [Beginner MVVM Navigation Part 1](http://www.markodevcic.com/post/Beginner_MVVM_Navigation_Part_1/)
+* [How to switch views in MVVM app](https://social.msdn.microsoft.com/Forums/vstudio/en-US/95b7b61b-909d-4eb1-b2ed-5af9d8d38041/how-to-switch-views-in-mvvm-app?forum=wpf)
 
 ## API
 
