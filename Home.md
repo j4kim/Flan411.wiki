@@ -28,7 +28,8 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 * [Tutoriel Model-View-ViewModel pattern](https://www.tutorialspoint.com/mvvm/index.htm)
 * [Recommandations pour le pattern MVVM](https://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications/)
 * [Explication supplémentaire sur le databinding en MVVM](http://www.supinfo.com/articles/single/472-wpf-mvvm-data-binding)
-* [Navigation d'une vue à une autre](https://rachel53461.wordpress.com/2011/12/18/navigation-with-mvvm-2/)
+* ~~[Navigation d'une vue à une autre](https://rachel53461.wordpress.com/2011/12/18/navigation-with-mvvm-2/)~~
+* [Navigation en MVVM](https://social.technet.microsoft.com/wiki/contents/articles/30898.simple-navigation-technique-in-wpf-using-mvvm.aspx)
 
 ## API
 
