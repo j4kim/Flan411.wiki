@@ -30,6 +30,7 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 * [Explication supplémentaire sur le databinding en MVVM](http://www.supinfo.com/articles/single/472-wpf-mvvm-data-binding)
 * [Navigation d'une vue à une autre](https://rachel53461.wordpress.com/2011/12/18/navigation-with-mvvm-2/)
 * [Navigation en MVVM](https://social.technet.microsoft.com/wiki/contents/articles/30898.simple-navigation-technique-in-wpf-using-mvvm.aspx)
+* [Switching between WPF XAML views using MVVM DataTriggers](http://www.technical-recipes.com/2016/switching-between-wpf-xaml-views-using-mvvm-datatriggers/)
 
 ## API
 
