@@ -29,7 +29,7 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 * [Gérer les réponse HTTP contenant des fichiers](https://blogs.msdn.microsoft.com/henrikn/2012/02/17/httpclient-downloading-to-a-local-file/)
 
 ## MVVM (Model View ViewModel)
-
+* [Simple navigation technique in WPF using MVVM](https://social.technet.microsoft.com/wiki/contents/articles/30898.simple-navigation-technique-in-wpf-using-mvvm.aspx)
 * [Tutoriel de la documentation officielle](https://msdn.microsoft.com/en-us/library/gg430857(v=pandp.40).aspx)
 * [Tutoriel Model-View-ViewModel pattern](https://www.tutorialspoint.com/mvvm/index.htm)
 * [Recommandations pour le pattern MVVM](https://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications/)
