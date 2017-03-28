@@ -41,6 +41,12 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 * [How to switch views in MVVM app](https://social.msdn.microsoft.com/Forums/vstudio/en-US/95b7b61b-909d-4eb1-b2ed-5af9d8d38041/how-to-switch-views-in-mvvm-app?forum=wpf)
 * [worlds-simplest-csharp-wpf-mvvm-example](https://github.com/MarkWithall/worlds-simplest-csharp-wpf-mvvm-example)
 * [WPF MVVM navigate views](http://stackoverflow.com/a/19654812)
+
+## Templating avec des objets
+
+* [ItemsControl](http://www.wpf-tutorial.com/list-controls/itemscontrol/)
+
+
 ## Gestion des images
 
 Utile pour l'affichage des posters des films/séries depuis OMDb.
