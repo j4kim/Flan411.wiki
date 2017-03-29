@@ -46,7 +46,6 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 
 * [ItemsControl](http://www.wpf-tutorial.com/list-controls/itemscontrol/)
 
-
 ## Gestion des images
 
 Utile pour l'affichage des posters des films/séries depuis OMDb.
@@ -57,6 +56,10 @@ Utile pour l'affichage des posters des films/séries depuis OMDb.
 ## Animations
 
 * [Package Font Awesome](https://github.com/charri/Font-Awesome-WPF/blob/master/README-WPF.md)
+
+## The schaeferic zone
+
+* [Outils de cryptographie proposés par .NET](https://msdn.microsoft.com/de-de/library/system.security.cryptography(v=vs.110).aspx)
 
 ## APIs
 
