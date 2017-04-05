@@ -53,6 +53,10 @@ Utile pour l'affichage des posters des films/séries depuis OMDb.
 * [Showing image in WPF using the URL link](http://stackoverflow.com/a/18435921)
 * [Image loading from web in wpf/surface](http://stackoverflow.com/a/4375543)
 
+## Styler des composants WPF
+
+* [Dictionnaire de ressources (Resources Dictionnary)](http://stackoverflow.com/questions/1443033/wpf-and-external-css-file)
+
 ## Animations
 
 * [Package Font Awesome](https://github.com/charri/Font-Awesome-WPF/blob/master/README-WPF.md)
