@@ -65,6 +65,7 @@ Utile pour l'affichage des posters des films/séries depuis OMDb.
 
 APIs qui pourraient être utilisées.
 
+* [Liste plutôt exhaustive d'APIs permettant de récupérer les informations d'un film ou d'une série](https://github.com/toddmotto/public-apis#video)
 * [Documentation de l'API T411](https://api.t411.li/)
 * [Documentation de l'API TVShowTime](https://api.tvshowtime.com/doc)
 * [The Open Movie Database (OMDb)](http://www.omdbapi.com/)
