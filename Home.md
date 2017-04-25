@@ -26,7 +26,8 @@ Le but du projet est de réaliser un navigateur de torrent permettant de téléc
 ## HTTP
 
 * [Modification des headers de la requête HTTP pour y insérer un token d'authentificaiton](http://stackoverflow.com/questions/14627399/setting-authorization-header-of-httpclient)
-* [Gérer les réponse HTTP contenant des fichiers](https://blogs.msdn.microsoft.com/henrikn/2012/02/17/httpclient-downloading-to-a-local-file/)
+* ~~[Gérer les réponse HTTP contenant des fichiers](https://blogs.msdn.microsoft.com/henrikn/2012/02/17/httpclient-downloading-to-a-local-file/)~~
+* [Gérer le téléchargement de fichier avec WebRequest](http://stackoverflow.com/a/9858048)
 
 ## MVVM (Model View ViewModel)
 * [Simple navigation technique in WPF using MVVM](https://social.technet.microsoft.com/wiki/contents/articles/30898.simple-navigation-technique-in-wpf-using-mvvm.aspx)
